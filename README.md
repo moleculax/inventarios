@@ -1,4 +1,4 @@
-# 📦 Inventarios API
+# 📦 Inventarios API (Simple Inventory Management API)
 
 API REST desarrollada con **FastAPI**, **SQLAlchemy** y **PostgreSQL** para la gestión integral de productos e inventarios.
 
@@ -12,26 +12,7 @@ API REST desarrollada con **FastAPI**, **SQLAlchemy** y **PostgreSQL** para la g
 
 ---
 
-## 📁 Estructura del proyecto
 
-```text
-inventarios/
-├── connect/
-│   ├── __init__.py
-│   └── conexion.py          # Configuración de SQLAlchemy, Engine y sesiones
-├── models/
-│   ├── __init__.py
-│   └── productModel.py      # Modelo de la tabla product en PostgreSQL
-├── routers/
-│   ├── __init__.py
-│   └── productRouters.py    # Endpoints de gestión de productos
-├── schemas/
-│   ├── __init__.py
-│   └── productSchema.py     # Esquemas de validación Pydantic
-├── main.py                  # Punto de entrada de la aplicación FastAPI
-├── requirements.txt         # Dependencias del proyecto
-└── README.md
-```
 
 ---
 
